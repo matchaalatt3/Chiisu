@@ -1,11 +1,11 @@
-## Kotatsu contribution guidelines
+## Panduan kontribusi Kotatsu
 
-+ If you want to **fix bugs** or **implement new features** that **already have an [issue card](https://github.com/Kotatsu-Redo/Kotatsu-Redo/issues):** please assign this issue to you and/or comment about it.
-+ If you want to **implement a new feature:** open an issue or discussion regarding it to ensure it will be accepted.
-+ In case you want to **add a new manga source,** refer to the [parsers repository](https://github.com/Kotatsu-Redo/kotatsu-parsers-redo).
++ Kalau mau **memperbaiki bug** atau **membuat fitur baru** yang **sudah punya [kartu issue](https://github.com/Kotatsu-Redo/Kotatsu-Redo/issues):** tugaskan issue itu ke dirimu dan/atau tulis komentar di sana.
++ Kalau mau **membuat fitur baru:** buka issue atau diskusi dulu untuk memastikan fiturnya akan diterima.
++ Kalau mau **menambah sumber manga baru,** lihat [repositori parser](https://github.com/Kotatsu-Redo/kotatsu-parsers-redo).
 
-**Refactoring** or some **dev-faces improvements** might also be accepted. However, please stick to the following principles:
+**Refactoring** atau **perbaikan untuk kenyamanan developer** juga mungkin diterima. Namun, harap ikuti prinsip berikut:
 
-+ **Performance matters.** In the case of choosing between source code beauty and performance, performance should be a priority. 
-+ Please, **do not modify readme and other information files** (except for typos).
-+ **Avoid adding new dependencies** unless required. APK size is important.
++ **Performa itu penting.** Kalau harus memilih antara keindahan kode dan performa, utamakan performa.
++ **Jangan ubah README dan file informasi lainnya** (kecuali untuk memperbaiki salah ketik).
++ **Hindari menambah dependensi baru** kecuali memang perlu. Ukuran APK penting.
